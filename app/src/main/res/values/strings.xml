@@ -4,4 +4,6 @@
     <string name="restart">Restart (20)</string>
     <string name="r_commander">Restart (30)</string>
     <string name="r_multi">Restart (40)</string>
+    <string name="plus_desc">Increase life</string>
+    <string name="minus_desc">Decrease life</string>
 </resources>
